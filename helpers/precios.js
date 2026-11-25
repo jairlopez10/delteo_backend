@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { buscarcupon, descuentocupon, regalocupon } from './cupones.js';
 
 /*
 Recalcula el precio de una orden usando SIEMPRE el catalogo del backend.
@@ -61,6 +62,8 @@ Los montos van en pesos enteros: el peso colombiano no usa decimales.
 
 opciones.metodopago: con 'wompi' se aplica el descuento por pagar en linea.
 Contra entrega (o sin opciones) no lleva descuento.
+opciones.cupon: codigo escrito por el cliente. El valor del descuento y el regalo
+salen SIEMPRE de la lista del servidor (helpers/cupones.js), nunca del navegador.
 */
 export const calcularorden = (itemscarrito, opciones = {}) => {
     const { porclave, reglas: r } = catalogo();
@@ -133,11 +136,23 @@ export const calcularorden = (itemscarrito, opciones = {}) => {
 
     const subtotal = items.reduce((suma, item) => suma + item.subtotal, 0);
     const descuento = opciones.metodopago === 'wompi' ? descuentoprepago(subtotal) : 0;
-    const total = subtotal - descuento;
+
+    /*
+    Cupon. El navegador manda solo el codigo. Un codigo que no existe se ignora sin romper
+    el pedido: el checkout ya le dijo al cliente si era valido antes de llegar aqui.
+    El descuento por prepago se sigue calculando sobre el subtotal, no sobre el cupon.
+    */
+    const cuponaplicado = buscarcupon(opciones.cupon);
+    const rebajacupon = descuentocupon(cuponaplicado);
+    const regalo = regalocupon(cuponaplicado);
+    const total = Math.max(0, subtotal - descuento - rebajacupon);
 
     if (subtotal < r.pedidominimo) {
         errores.push(`El pedido minimo es de $${r.pedidominimo.toLocaleString('es-CO')}.`);
     }
 
-    return { ok: errores.length === 0, items, subtotal, descuento, total, errores };
+    return {
+        ok: errores.length === 0, items, subtotal, descuento, total, errores,
+        cupon: cuponaplicado?.codigo || null, descuentocupon: rebajacupon, regalo
+    };
 };

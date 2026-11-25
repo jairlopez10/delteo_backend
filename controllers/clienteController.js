@@ -29,7 +29,11 @@ const recordar = (pedidoid) => {
 // lo que mando el navegador, que es lo mismo que queda en el Sheet.
 const datosparameta = (pedidoinfo) => {
     const productos = Array.isArray(pedidoinfo.productos) ? pedidoinfo.productos : []
-    const calculo = calcularorden(productos.map(({ id, nombre, cantidad }) => ({ id, nombre, cantidad: Number(cantidad) })))
+    // El cupon va en el calculo para que el valor que reporta Meta sea el que el cliente paga
+    const calculo = calcularorden(
+        productos.map(({ id, nombre, cantidad }) => ({ id, nombre, cantidad: Number(cantidad) })),
+        { cupon: pedidoinfo.cupon }
+    )
     if (calculo.ok) return { total: calculo.total, items: calculo.items }
 
     return {

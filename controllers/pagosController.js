@@ -1,6 +1,7 @@
 import crypto from 'crypto';
 import enviarpedidoinfo from '../helpers/enviarpedidoinfo.js';
 import { calcularorden, idproducto } from '../helpers/precios.js';
+import { textoregalo } from '../helpers/cupones.js';
 import { atribuciondelrequest, enviarpurchase, eventidpurchase } from '../helpers/metacapi.js';
 import {
     ESTADOS, actualizarpago, buscarporreferencia, conbloqueo,
@@ -62,10 +63,11 @@ const nuevoordenid = () =>
 
 const crearorden = async (req, res) => {
     try {
-        const { items, cliente, atribucion } = req.body || {};
+        const { items, cliente, atribucion, cupon } = req.body || {};
 
-        // El pago en linea lleva el descuento por prepago; el checkout muestra el mismo valor
-        const calculo = calcularorden(items, { metodopago: 'wompi' });
+        // El pago en linea lleva el descuento por prepago; el checkout muestra el mismo valor.
+        // El cupon lo resuelve el servidor con su propia lista: el navegador solo manda el codigo.
+        const calculo = calcularorden(items, { metodopago: 'wompi', cupon });
         const revisioncliente = validarcliente(cliente);
         const errores = [...revisioncliente.errores, ...calculo.errores];
 
@@ -96,7 +98,13 @@ const crearorden = async (req, res) => {
             del webhook quede atribuido al navegador y al anuncio. Van dentro del JSON de
             cliente para no agregar columnas a la pestaña Pagos.
             */
-            cliente: { ...revisioncliente.cliente, atribucion: atribuciondelrequest(req, atribucion) },
+            cliente: {
+                ...revisioncliente.cliente,
+                atribucion: atribuciondelrequest(req, atribucion),
+                // Cupon y regalo viajan dentro del JSON de cliente para no agregar columnas a Pagos
+                cupon: calculo.cupon,
+                regalo: calculo.regalo
+            },
             items: calculo.items
         });
 
@@ -139,6 +147,9 @@ const crearorden = async (req, res) => {
             total: calculo.total,
             subtotal: calculo.subtotal,
             descuento: calculo.descuento,
+            cupon: calculo.cupon,
+            descuentocupon: calculo.descuentocupon,
+            regalo: calculo.regalo,
             items: calculo.items,
             // Listo para redirigir. Se devuelven tambien los campos sueltos por si
             // en el futuro se quiere usar un formulario o el widget.
@@ -233,7 +244,10 @@ const sincronizar = async (transaccion, fuente) => {
 
 // Escribe el pedido en la pestaña Orders reutilizando el helper que ya existia
 const escribirorden = async (fila, transaccion) => {
-    const productostext = fila.items.map(item => `${item.cantidad} - ${item.nombre} || `).join('');
+    const { cupon, regalo } = fila.cliente || {};
+    // El regalo del cupon se suma al texto del pedido como un producto mas: es gratis y va incluido
+    const productostext = fila.items.map(item => `${item.cantidad} - ${item.nombre} || `).join('')
+        + (regalo ? `${textoregalo(regalo, cupon)} || ` : '');
     const total = fila.montoencentavos / 100;
 
     await enviarpedidoinfo({
@@ -342,6 +356,8 @@ const consultarpago = async (req, res) => {
             metodopago: transaccion.payment_method_type || null,
             total: fila ? fila.montoencentavos / 100 : Number(transaccion.amount_in_cents) / 100,
             items: fila?.items || [],
+            cupon: fila?.cliente?.cupon || null,
+            regalo: fila?.cliente?.regalo || null,
             nombre: fila?.cliente?.nombre || null,
             ciudad: fila?.cliente?.ciudad || null,
             zona: fila?.cliente?.zona || null,
