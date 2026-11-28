@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-20T03:22:38.573Z",
+  "generado": "2026-11-28T16:30:12.526Z",
   "origen": "../frontend/src/components/Productosdb.jsx",
   "reglas": {
     "enviopequeno": 10000,
@@ -1243,8 +1243,8 @@
     {
       "id": 378,
       "nombre": "Tiburon o Delfin Control Remoto (Tiburon)",
-      "precio": 119900,
-      "preciobase": 99900,
+      "precio": 109900,
+      "preciobase": 89900,
       "status": "disponible",
       "idpadre": 378
     },
@@ -1355,10 +1355,18 @@
     {
       "id": 399,
       "nombre": "Tiburon o Delfin Control Remoto (Delfin)",
-      "precio": 119900,
-      "preciobase": 99900,
+      "precio": 109900,
+      "preciobase": 89900,
       "status": "disponible",
       "idpadre": 378
+    },
+    {
+      "id": 400,
+      "nombre": "Computador con Pantalla y Mousee (Spiderman)",
+      "precio": 79900,
+      "preciobase": 59900,
+      "status": "disponible",
+      "idpadre": 381
     },
     {
       "id": 400,
@@ -1373,7 +1381,7 @@
       "nombre": "M16 Hidrogel Recargable con Luz y Humo",
       "precio": 139900,
       "preciobase": 119900,
-      "status": "No Stock",
+      "status": "disponible",
       "idpadre": null
     },
     {
