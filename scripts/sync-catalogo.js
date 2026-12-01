@@ -59,7 +59,9 @@ const construiritems = (productos) => {
                     nombre: `${producto.titulo} (${opcion.texto})`,
                     precio,
                     preciobase: producto.precio,
-                    status: producto.status,
+                    // Una variante agotada (status propio) manda sobre el del producto:
+                    // si no, el backend aceptaria una orden de un color que ya no hay.
+                    status: opcion.status || producto.status,
                     idpadre: producto.id
                 })
             })

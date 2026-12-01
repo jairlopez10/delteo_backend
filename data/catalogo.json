@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-28T16:30:12.526Z",
+  "generado": "2026-12-01T05:55:39.657Z",
   "origen": "../frontend/src/components/Productosdb.jsx",
   "reglas": {
     "enviopequeno": 10000,
@@ -29,7 +29,7 @@
       "nombre": "Kit de Uñas X12 con Brillos",
       "precio": 19900,
       "preciobase": 9900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -37,7 +37,7 @@
       "nombre": "Computador con Pantalla y Mouse",
       "precio": 79900,
       "preciobase": 59900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -45,7 +45,7 @@
       "nombre": "Computador Interactivo 130 Actividades",
       "precio": 119900,
       "preciobase": 99900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -53,7 +53,7 @@
       "nombre": "Barbie +10 Vestidos con Hija, Bicicleta y Accesorios",
       "precio": 89999,
       "preciobase": 69999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -85,7 +85,7 @@
       "nombre": "Barbie +6 Vestidos con 2 Hijas y Pony",
       "precio": 54999,
       "preciobase": 34999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -101,7 +101,7 @@
       "nombre": "Carro Lanza Vapor, Movimiento, Luces y Sonido",
       "precio": 49900,
       "preciobase": 29900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -109,7 +109,7 @@
       "nombre": "Perro con Sensor de Movimiento, Ladra",
       "precio": 67999,
       "preciobase": 47999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -117,7 +117,7 @@
       "nombre": "Pista de Carros Neon Xtreme",
       "precio": 112999,
       "preciobase": 92999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -133,7 +133,7 @@
       "nombre": "Carro a Control Remoto con Efecto Vapor",
       "precio": 119900,
       "preciobase": 99900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -141,7 +141,7 @@
       "nombre": "Carro a Control Remoto Estilo Ferrari",
       "precio": 73900,
       "preciobase": 53900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -149,7 +149,7 @@
       "nombre": "Carro a Control Remoto (Bidireccional)",
       "precio": 44900,
       "preciobase": 24900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -157,7 +157,7 @@
       "nombre": "Coche Plastico con Muñeca Baby y Tetero",
       "precio": 67999,
       "preciobase": 47999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -173,7 +173,7 @@
       "nombre": "Dragon a Control Remoto con Vapor y Huevos",
       "precio": 104999,
       "preciobase": 84999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -213,7 +213,7 @@
       "nombre": "Slime con Sorpresa de los Vengadores",
       "precio": 17999,
       "preciobase": 7999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -221,7 +221,7 @@
       "nombre": "Slime con Sorpresa de Mario Bros",
       "precio": 17999,
       "preciobase": 7999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -229,7 +229,7 @@
       "nombre": "Slime con Sorpresa de Paw Patrol",
       "precio": 17999,
       "preciobase": 7999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -237,7 +237,7 @@
       "nombre": "Slime con Sorpresa de Princesas Grande",
       "precio": 24999,
       "preciobase": 14999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -245,7 +245,7 @@
       "nombre": "Slime con Sorpresa de Vengadores Grande",
       "precio": 24999,
       "preciobase": 14999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -253,7 +253,7 @@
       "nombre": "Slime con Sorpresa de Princesas Disney",
       "precio": 17999,
       "preciobase": 7999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -261,7 +261,7 @@
       "nombre": "Bumble Bee Bailarin, Luces y Sonido",
       "precio": 59999,
       "preciobase": 39999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -269,7 +269,7 @@
       "nombre": "Mesa Proyector con Tanque de Agua, 8 Rompecabezas, 12 Marcadores, Sellos",
       "precio": 114900,
       "preciobase": 94900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -277,7 +277,7 @@
       "nombre": "Computador Interactivo Unisex",
       "precio": 49900,
       "preciobase": 29900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -285,7 +285,7 @@
       "nombre": "Patito Burbujeante Bailarin",
       "precio": 69900,
       "preciobase": 49900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -293,7 +293,7 @@
       "nombre": "Carro Loco con Movimiento, Luces y Sonido",
       "precio": 49900,
       "preciobase": 29900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -349,7 +349,7 @@
       "nombre": "Juego Jenga con Dados",
       "precio": 28999,
       "preciobase": 18999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -389,7 +389,7 @@
       "nombre": "Pez con Movimiento, Luces y Sonido",
       "precio": 59999,
       "preciobase": 39999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -421,7 +421,7 @@
       "nombre": "Spiderman Bailarin, Luces y Sonido",
       "precio": 59999,
       "preciobase": 39999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -429,7 +429,7 @@
       "nombre": "Iron Man Bailarin, Luces y Sonido",
       "precio": 59999,
       "preciobase": 39999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -437,7 +437,7 @@
       "nombre": "Carro Loco Grafiti Control Bateria Recargable",
       "precio": 59900,
       "preciobase": 39900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -453,7 +453,7 @@
       "nombre": "Carro Tanque Lanza Granadas",
       "precio": 64999,
       "preciobase": 44999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -469,7 +469,7 @@
       "nombre": "Maleta Tocador con Accesorios",
       "precio": 59999,
       "preciobase": 39999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -477,7 +477,7 @@
       "nombre": "Maleta Tocador con Luz y Sonido",
       "precio": 106999,
       "preciobase": 86999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -485,7 +485,7 @@
       "nombre": "Maleta Cocina con Accesorios",
       "precio": 59999,
       "preciobase": 39999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -493,7 +493,7 @@
       "nombre": "Maleta Veterinaria Mascota (Rosada y Azul)",
       "precio": 79999,
       "preciobase": 59999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -501,7 +501,7 @@
       "nombre": "Maleta Tocador 3 en 1",
       "precio": 74999,
       "preciobase": 54999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -509,7 +509,7 @@
       "nombre": "Maleta Cocina 3 en 1",
       "precio": 74999,
       "preciobase": 54999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -517,7 +517,7 @@
       "nombre": "Carros Impulso Grafiti",
       "precio": 19999,
       "preciobase": 9999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -525,7 +525,7 @@
       "nombre": "Camion con 3 Carritos de Plants VS Zombies",
       "precio": 59900,
       "preciobase": 39900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -549,7 +549,7 @@
       "nombre": "Kit Guitarra con Parlante y Microfono",
       "precio": 179900,
       "preciobase": 159900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -557,7 +557,7 @@
       "nombre": "Cry Baby Sorpresa Huevo",
       "precio": 99900,
       "preciobase": 79900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -565,7 +565,7 @@
       "nombre": "Tetris Hello Kitty & Spiderman",
       "precio": 24999,
       "preciobase": 14999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -581,7 +581,7 @@
       "nombre": "Registradora con Carrito Mercado y Accesorios",
       "precio": 99900,
       "preciobase": 79900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -589,7 +589,7 @@
       "nombre": "Maleta Constructor con Accesorios",
       "precio": 74900,
       "preciobase": 54900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -605,7 +605,7 @@
       "nombre": "Maquillaje Unicornio Juguete",
       "precio": 52900,
       "preciobase": 32900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -613,7 +613,7 @@
       "nombre": "Pista Carros Estilo Cocodrilo",
       "precio": 99999,
       "preciobase": 79999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -621,7 +621,7 @@
       "nombre": "Pista Carros Estilo Tiburon",
       "precio": 99999,
       "preciobase": 79999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -637,7 +637,7 @@
       "nombre": "Muñeca Doctora Juguetes con Luz en El Cabello",
       "precio": 84900,
       "preciobase": 64900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -645,7 +645,7 @@
       "nombre": "Shakira Mediana",
       "precio": 59900,
       "preciobase": 39900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -653,7 +653,7 @@
       "nombre": "Mario o Luigi X1 Blister",
       "precio": 40999,
       "preciobase": 20999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -661,7 +661,7 @@
       "nombre": "Muñeca Cry Baby Orina con Pañal y Tetero",
       "precio": 69900,
       "preciobase": 49900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -677,7 +677,7 @@
       "nombre": "Kit Maquillaje con Secador de Uñas",
       "precio": 61900,
       "preciobase": 41900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -685,7 +685,7 @@
       "nombre": "Peluche Minie Mouse",
       "precio": 59900,
       "preciobase": 39900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -693,7 +693,7 @@
       "nombre": "Peluche Mario Bros",
       "precio": 59900,
       "preciobase": 39900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -701,7 +701,7 @@
       "nombre": "Bebe Sonido con Sleeping y Canguro",
       "precio": 82900,
       "preciobase": 62900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -709,7 +709,7 @@
       "nombre": "Barbie Individual Maciza",
       "precio": 21999,
       "preciobase": 11999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -717,7 +717,7 @@
       "nombre": "Playdoh de Pulpo",
       "precio": 64900,
       "preciobase": 44900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -725,7 +725,7 @@
       "nombre": "Barbie con Mascota",
       "precio": 59999,
       "preciobase": 39999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -733,7 +733,7 @@
       "nombre": "Barbie Sirena con Luz y Sonido",
       "precio": 43900,
       "preciobase": 23900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -741,7 +741,7 @@
       "nombre": "Muñecas Encanto X2",
       "precio": 54999,
       "preciobase": 34999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -749,7 +749,7 @@
       "nombre": "Muñeca Encanto X1",
       "precio": 29999,
       "preciobase": 19999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -757,7 +757,7 @@
       "nombre": "Vengadores X4 Blister",
       "precio": 59900,
       "preciobase": 39900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -773,7 +773,7 @@
       "nombre": "Boquitoqui de Personajes",
       "precio": 49900,
       "preciobase": 29900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -781,7 +781,7 @@
       "nombre": "Peluche Chimuelo",
       "precio": 49900,
       "preciobase": 29900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -789,7 +789,7 @@
       "nombre": "Baby Yoda X3 en Blister",
       "precio": 41900,
       "preciobase": 21900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -805,7 +805,7 @@
       "nombre": "Sonajero Digital Musical",
       "precio": 29999,
       "preciobase": 19999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -813,7 +813,7 @@
       "nombre": "Triceratops con Movimiento, Luces y Sonido",
       "precio": 57900,
       "preciobase": 37900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -821,7 +821,7 @@
       "nombre": "Organeta Vaca con Luz y Sonido",
       "precio": 48900,
       "preciobase": 28900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -837,7 +837,7 @@
       "nombre": "Cry Baby Doctora",
       "precio": 59900,
       "preciobase": 39900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -845,7 +845,7 @@
       "nombre": "Organeta Granja con Luz y Sonido",
       "precio": 45900,
       "preciobase": 25900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -853,7 +853,7 @@
       "nombre": "Organeta Perro con Luz y Sonido",
       "precio": 62900,
       "preciobase": 42900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -861,7 +861,7 @@
       "nombre": "Organeta Caballo con Luz y Sonido",
       "precio": 62900,
       "preciobase": 42900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -869,7 +869,7 @@
       "nombre": "Pistola con Laser Lanza Dardos e Hidrogel",
       "precio": 49900,
       "preciobase": 29900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -877,7 +877,7 @@
       "nombre": "Carro Transformer a Control Remoto",
       "precio": 99999,
       "preciobase": 79999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -885,7 +885,7 @@
       "nombre": "Dinosaurio Lanza Vapor y Pone Huevos",
       "precio": 89900,
       "preciobase": 69900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -893,7 +893,7 @@
       "nombre": "Dinosaurio Chimuelo con Ginete",
       "precio": 69999,
       "preciobase": 49999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -901,7 +901,7 @@
       "nombre": "Dinosaurio Lanza Ping Pong",
       "precio": 79999,
       "preciobase": 59999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -909,7 +909,7 @@
       "nombre": "Lego Transformer 527 Pcs",
       "precio": 98900,
       "preciobase": 78900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -917,7 +917,7 @@
       "nombre": "Lego Barco Dragon de 335 Pcs",
       "precio": 79900,
       "preciobase": 59900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -925,7 +925,7 @@
       "nombre": "Pista Paw Patrol con 2 Carros",
       "precio": 99999,
       "preciobase": 79999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -933,7 +933,7 @@
       "nombre": "Peluche Sonic",
       "precio": 51900,
       "preciobase": 31900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -949,7 +949,7 @@
       "nombre": "LOL con Huevo Sorpresa Blister",
       "precio": 44900,
       "preciobase": 24900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -957,7 +957,7 @@
       "nombre": "Dinosaurio para Pintar",
       "precio": 41900,
       "preciobase": 21900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -965,7 +965,7 @@
       "nombre": "Peluche Iron Man",
       "precio": 69900,
       "preciobase": 49900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -989,7 +989,7 @@
       "nombre": "Pista Mario Karts",
       "precio": 104999,
       "preciobase": 84999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -997,7 +997,7 @@
       "nombre": "Lego Mario Bros 3 en 1",
       "precio": 84999,
       "preciobase": 64999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -1005,7 +1005,7 @@
       "nombre": "Lego Transformers de 816 Piezas",
       "precio": 104900,
       "preciobase": 84900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -1037,7 +1037,7 @@
       "nombre": "Lego Avengers de 273 Piezas",
       "precio": 59900,
       "preciobase": 39900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -1053,7 +1053,7 @@
       "nombre": "Carro Control Vengadores Recargable",
       "precio": 119900,
       "preciobase": 99900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -1069,7 +1069,7 @@
       "nombre": "Carro Control Todo Terreno Recargable (Grande)",
       "precio": 136999,
       "preciobase": 116999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -1085,7 +1085,7 @@
       "nombre": "Carro Control Dinosaurio Recargable",
       "precio": 74999,
       "preciobase": 54999,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -1109,7 +1109,7 @@
       "nombre": "Pista Electrica en 8 con 2 Carros",
       "precio": 149900,
       "preciobase": 129900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -1125,7 +1125,7 @@
       "nombre": "Bebe Sentidos",
       "precio": 139900,
       "preciobase": 119900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -1165,7 +1165,7 @@
       "nombre": "Tanque Control Remoto y Manilla Lanza Hidrogel y Vapor de Agua Recargable",
       "precio": 169900,
       "preciobase": 149900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -1253,7 +1253,7 @@
       "nombre": "Drifter Lancha Control Remoto",
       "precio": 129900,
       "preciobase": 109900,
-      "status": "disponible",
+      "status": "No stock",
       "idpadre": null
     },
     {
@@ -1285,7 +1285,7 @@
       "nombre": "Nutria Relajante Respira",
       "precio": 89900,
       "preciobase": 69900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": null
     },
     {
@@ -1309,7 +1309,7 @@
       "nombre": "Computador con Pantalla Interactivo (Rosado)",
       "precio": 79900,
       "preciobase": 59900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": 386
     },
     {
@@ -1373,7 +1373,7 @@
       "nombre": "Computador con Pantalla Interactivo (Azul)",
       "precio": 79900,
       "preciobase": 59900,
-      "status": "disponible",
+      "status": "No Stock",
       "idpadre": 386
     },
     {
@@ -1397,7 +1397,7 @@
       "nombre": "Perro Caminador, Repetidor y de Sensor (Blanco con Negro)",
       "precio": 99900,
       "preciobase": 79900,
-      "status": "disponible",
+      "status": "NoStock",
       "idpadre": 387
     },
     {
@@ -1413,7 +1413,7 @@
       "nombre": "Perro Caminador, Repetidor y de Sensor (Blanco)",
       "precio": 99900,
       "preciobase": 79900,
-      "status": "disponible",
+      "status": "NoStock",
       "idpadre": 387
     },
     {
@@ -1423,6 +1423,126 @@
       "preciobase": 59900,
       "status": "disponible",
       "idpadre": null
+    },
+    {
+      "id": 410,
+      "nombre": "Set de Pádel para Niños, 2 Raquetas y 2 Pelotas",
+      "precio": 66900,
+      "preciobase": 46900,
+      "status": "disponible",
+      "idpadre": null
+    },
+    {
+      "id": 411,
+      "nombre": "Bolso Tocador de Maquillaje con Espejo y Secador",
+      "precio": 64900,
+      "preciobase": 44900,
+      "status": "disponible",
+      "idpadre": null
+    },
+    {
+      "id": 412,
+      "nombre": "Set de Dos Arcos de Fútbol con Balón e Inflador",
+      "precio": 82900,
+      "preciobase": 62900,
+      "status": "disponible",
+      "idpadre": null
+    },
+    {
+      "id": 413,
+      "nombre": "Pato Bailarín con Luces y Música",
+      "precio": 62900,
+      "preciobase": 42900,
+      "status": "disponible",
+      "idpadre": null
+    },
+    {
+      "id": 414,
+      "nombre": "Set de 4 Carros de Construcción",
+      "precio": 50900,
+      "preciobase": 30900,
+      "status": "disponible",
+      "idpadre": null
+    },
+    {
+      "id": 415,
+      "nombre": "Carro Armable de Carreras con Control Remoto",
+      "precio": 77900,
+      "preciobase": 57900,
+      "status": "disponible",
+      "idpadre": null
+    },
+    {
+      "id": 417,
+      "nombre": "Karaoke Portátil con Micrófono y Luces",
+      "precio": 72900,
+      "preciobase": 52900,
+      "status": "disponible",
+      "idpadre": null
+    },
+    {
+      "id": 418,
+      "nombre": "Pistola de Burbujas de 10 Huecos",
+      "precio": 56900,
+      "preciobase": 36900,
+      "status": "disponible",
+      "idpadre": null
+    },
+    {
+      "id": 419,
+      "nombre": "Guitarra Infantil con Micrófono y Gafas",
+      "precio": 72900,
+      "preciobase": 52900,
+      "status": "disponible",
+      "idpadre": null
+    },
+    {
+      "id": 420,
+      "nombre": "Fábrica de Helados de Plastilina",
+      "precio": 66900,
+      "preciobase": 46900,
+      "status": "disponible",
+      "idpadre": null
+    },
+    {
+      "id": 421,
+      "nombre": "Repuesto de Plastilina x 4 Tarros",
+      "precio": 46900,
+      "preciobase": 26900,
+      "status": "disponible",
+      "idpadre": null
+    },
+    {
+      "id": 422,
+      "nombre": "Moto Armable de Bloques con Casco, 402 Piezas (Negra)",
+      "precio": 67900,
+      "preciobase": 47900,
+      "status": "disponible",
+      "idpadre": 416
+    },
+    {
+      "id": 423,
+      "nombre": "Moto Armable de Bloques con Casco, 402 Piezas (Verde)",
+      "precio": 67900,
+      "preciobase": 47900,
+      "status": "disponible",
+      "idpadre": 416
+    },
+    {
+      "id": 424,
+      "nombre": "Moto Armable de Bloques con Casco, 402 Piezas (Naranja)",
+      "precio": 67900,
+      "preciobase": 47900,
+      "status": "disponible",
+      "idpadre": 416
+    },
+    {
+      "id": 425,
+      "nombre": "Moto Armable de Bloques con Casco, 402 Piezas (Roja)",
+      "precio": 67900,
+      "preciobase": 47900,
+      "status": "disponible",
+      "idpadre": 416
     }
   ]
 }
