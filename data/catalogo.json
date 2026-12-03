@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-01T05:55:39.657Z",
+  "generado": "2026-12-03T05:08:22.319Z",
   "origen": "../frontend/src/components/Productosdb.jsx",
   "reglas": {
     "enviopequeno": 10000,
@@ -1347,8 +1347,8 @@
     {
       "id": 395,
       "nombre": "MP5 Hidrogel Recargable con Luz y Humo",
-      "precio": 99900,
-      "preciobase": 79900,
+      "precio": 87900,
+      "preciobase": 67900,
       "status": "disponible",
       "idpadre": null
     },
