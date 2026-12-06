@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T15:50:10.908Z",
+  "generado": "2026-12-06T03:59:30.787Z",
   "origen": "../frontend/src/components/Productosdb.jsx",
   "reglas": {
     "enviopequeno": 10000,
@@ -1357,7 +1357,7 @@
       "nombre": "Tiburon o Delfin Control Remoto (Delfin)",
       "precio": 109900,
       "preciobase": 89900,
-      "status": "disponible",
+      "status": "NoStock",
       "idpadre": 378
     },
     {
@@ -1397,7 +1397,7 @@
       "nombre": "Perro Caminador, Repetidor y de Sensor (Blanco con Negro)",
       "precio": 99900,
       "preciobase": 79900,
-      "status": "NoStock",
+      "status": "disponible",
       "idpadre": 387
     },
     {
@@ -1413,7 +1413,7 @@
       "nombre": "Perro Caminador, Repetidor y de Sensor (Blanco)",
       "precio": 99900,
       "preciobase": 79900,
-      "status": "NoStock",
+      "status": "disponible",
       "idpadre": 387
     },
     {
