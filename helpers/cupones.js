@@ -17,6 +17,7 @@ Para desactivar un cupon, quitalo de esta lista (y de la del frontend).
 
 export const CUPONES = [
     { codigo: 'BASTA26', tipo: 'regalo', regalo: 'Juego Basta' },
+    { codigo: 'PISTAGUA26', tipo: 'regalo', regalo: 'Pistola de Agua Recargable' },
     { codigo: 'COMUNI26', tipo: 'monto', valor: 15000 }
 ];
 
