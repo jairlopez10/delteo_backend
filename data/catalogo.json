@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-06T03:59:30.787Z",
+  "generado": "2026-12-09T02:49:58.340Z",
   "origen": "../frontend/src/components/Productosdb.jsx",
   "reglas": {
     "enviopequeno": 10000,
@@ -1259,8 +1259,8 @@
     {
       "id": 380,
       "nombre": "Velociraptor Dinosaurio a Control y Vapor",
-      "precio": 87900,
-      "preciobase": 67900,
+      "precio": 94900,
+      "preciobase": 74900,
       "status": "disponible",
       "idpadre": null
     },
@@ -1347,8 +1347,8 @@
     {
       "id": 395,
       "nombre": "MP5 Hidrogel Recargable con Luz y Humo",
-      "precio": 87900,
-      "preciobase": 67900,
+      "precio": 94900,
+      "preciobase": 74900,
       "status": "disponible",
       "idpadre": null
     },
