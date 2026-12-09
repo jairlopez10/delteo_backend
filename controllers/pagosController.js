@@ -2,7 +2,7 @@ import crypto from 'crypto';
 import enviarpedidoinfo from '../helpers/enviarpedidoinfo.js';
 import { calcularorden, idproducto } from '../helpers/precios.js';
 import { textoregalo } from '../helpers/cupones.js';
-import { atribuciondelrequest, enviarpurchase, eventidpurchase } from '../helpers/metacapi.js';
+import { atribuciondelrequest, enviarpurchase, eventidpurchase, ubicaciondeetiqueta } from '../helpers/metacapi.js';
 import {
     ESTADOS, actualizarpago, buscarporreferencia, conbloqueo,
     crearpago, esfinaldelteo, estadodesdewompi
@@ -276,7 +276,9 @@ const reportarpurchase = (fila) => {
         eventid: eventidpurchase(fila.ordenid),
         total: fila.montoencentavos / 100,
         items: fila.items.map(item => ({ ...item, idproducto: item.idproducto ?? idproducto(item.id, item.nombre) })),
-        atribucion: fila.cliente?.atribucion
+        atribucion: fila.cliente?.atribucion,
+        // Ciudad y departamento del pedido; a Meta solo llegan con hash
+        ubicacion: ubicaciondeetiqueta(fila.cliente?.ciudad, fila.cliente?.region)
     });
 };
 

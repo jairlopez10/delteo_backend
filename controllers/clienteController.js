@@ -1,7 +1,7 @@
 import enviarpedidoinfo from "../helpers/enviarpedidoinfo.js"
 import { calcularorden } from "../helpers/precios.js"
 import { conbloqueo } from "../helpers/pagossheet.js"
-import { atribuciondelrequest, enviarpurchase, eventidpurchase } from "../helpers/metacapi.js"
+import { atribuciondelrequest, enviarpurchase, eventidpurchase, ubicaciondeetiqueta } from "../helpers/metacapi.js"
 
 /*
 Pedido contra entrega.
@@ -74,7 +74,9 @@ const enviarpedido = async (req, res) => {
                 eventid: eventidpurchase(pedidoid),
                 total,
                 items,
-                atribucion: atribuciondelrequest(req, atribucion)
+                atribucion: atribuciondelrequest(req, atribucion),
+                // "Ciudad, Departamento" del checkout; a Meta solo llega con hash
+                ubicacion: ubicaciondeetiqueta(pedidoinfo.ciudad)
             })
         }
 
