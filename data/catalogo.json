@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-09T02:49:58.340Z",
+  "generado": "2026-12-11T07:26:44.806Z",
   "origen": "../frontend/src/components/Productosdb.jsx",
   "reglas": {
     "enviopequeno": 10000,
@@ -1543,6 +1543,14 @@
       "preciobase": 47900,
       "status": "disponible",
       "idpadre": 416
+    },
+    {
+      "id": 426,
+      "nombre": "Vector Hidrogel Recargable con Luz y Humo",
+      "precio": 94900,
+      "preciobase": 74900,
+      "status": "disponible",
+      "idpadre": null
     }
   ]
 }
