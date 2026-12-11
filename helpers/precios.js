@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { buscarcupon, descuentocupon, regalocupon } from './cupones.js';
+import { buscarcupon, descuentocupon, descuentodeljuguete, regalocupon } from './cupones.js';
 
 /*
 Recalcula el precio de una orden usando SIEMPRE el catalogo del backend.
@@ -143,11 +143,18 @@ export const calcularorden = (itemscarrito, opciones = {}) => {
     El descuento por prepago se sigue calculando sobre el subtotal, no sobre el cupon.
     */
     const cuponaplicado = buscarcupon(opciones.cupon);
-    const rebajacupon = descuentocupon(cuponaplicado);
+    /*
+    El cupon por juguete (familiar) no descuenta un monto fijo: baja cada precio del
+    carrito, asi que se suma juguete por juguete, con su cantidad.
+    */
+    const rebajacupon = cuponaplicado?.tipo === 'porjuguete'
+        ? items.reduce((suma, item) => suma + descuentodeljuguete(cuponaplicado, item.preciounitario) * item.cantidad, 0)
+        : descuentocupon(cuponaplicado);
     const regalo = regalocupon(cuponaplicado);
     const total = Math.max(0, subtotal - descuento - rebajacupon);
 
-    if (subtotal < r.pedidominimo) {
+    // El pedido minimo se mide sobre lo que se cobra despues del cupon, como en el checkout
+    if (subtotal - rebajacupon < r.pedidominimo) {
         errores.push(`El pedido minimo es de $${r.pedidominimo.toLocaleString('es-CO')}.`);
     }
 
